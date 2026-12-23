@@ -24,7 +24,9 @@ Three habits run through it: measure first, show where an answer came from, and 
 <a href="https://github.com/yrafique/raspberry-pi-time-machine"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-backup-dark.svg"><img src="assets/card-backup-light.svg" width="400" alt="Raspberry Pi Time Machine. One spare drive, one private backup share for every Mac in the house. Bash, Samba, Avahi, systemd."></picture></a>
 </p>
 
-<sub>The pictures are drawings. The scores, the turns and the recorded answer in them come from each project's own output, and the bank figures are sample data. Real screenshots are on each project's page. The control panel is built on the open-source [mlx-omni-server](https://github.com/madroidmaq/mlx-omni-server). MoneyFlows links to its public website, and the app's code is private.</sub>
+<sub>The pictures are drawings. The scores, the turns and the recorded answer in them come from each project's own output, and the bank figures are sample data. Real screenshots are on each project's page. The control panel is built on the open-source [mlx-omni-server](https://github.com/madroidmaq/mlx-omni-server). The MoneyFlows card opens its public website, and the app's code is private.</sub>
+
+**[Get MoneyFlows on the App Store](https://apps.apple.com/us/app/id6760608278)**
 
 ## Research
 
